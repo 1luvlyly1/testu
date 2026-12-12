@@ -1,0 +1,16 @@
+backlog_id: BL-PRIVATE-USC-001
+title: Cấp hạn mức không BPBĐ cho KH PRIVATE
+
+documents:
+  - /Volumes/risk_qa/test_agent/files/docs/cap_han_muc_private.md
+
+feature_dictionary: /Volumes/risk_qa/test_agent/files/reference/feature.txt
+
+# map biến không phải feature XML sang feature thật (nếu biết), ví dụ:
+# external_inputs:
+#   pd: {feature: new_model_pd_score}
+external_inputs: {}
+
+output:
+  catalog: risk_qa
+  schema: test_agent
